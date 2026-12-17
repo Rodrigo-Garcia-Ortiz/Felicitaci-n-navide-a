@@ -1,0 +1,86 @@
+---
+import Arbol from "./Arbol.jsx";
+
+const { title = "La magia de la Navidad" } = Astro.props;
+---
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <p class="eyebrow">✦ 18 · DICIEMBRE · 2026 ✦</p>
+
+    <h1>{title}</h1>
+
+    <p class="hero-text">
+      Disfruta de estos días tan especiales con tus seres queridos.
+    </p>
+
+    <a href="#felicitacion" class="hero-button">
+      Descubre tu felicitación
+    </a>
+  </div>
+
+  <div class="tree-container">
+    <Arbol client:load />
+  </div>
+</section>
+
+<style>
+  .hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    gap: 40px;
+  }
+
+  .hero-content {
+    max-width: 550px;
+  }
+
+  .eyebrow {
+    color: #e8c878;
+    letter-spacing: 3px;
+    font-size: 12px;
+  }
+
+  h1 {
+    color: #e8c878;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 75px);
+    margin: 20px 0;
+  }
+
+  .hero-text {
+    color: #e2e8e4;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .hero-button {
+    display: inline-block;
+    margin-top: 25px;
+    background: #b52e35;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: transform 0.3s;
+  }
+
+  .hero-button:hover {
+    transform: translateY(-4px);
+  }
+
+  .tree-container {
+    width: 350px;
+    max-width: 100%;
+  }
+
+  @media (max-width: 750px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>

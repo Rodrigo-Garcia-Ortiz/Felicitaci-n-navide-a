@@ -1,0 +1,74 @@
+---
+const {
+  title = "¡Feliz Navidad!",
+  message = "Que la magia de la Navidad llene tu hogar de amor, alegría y felicidad.",
+  signature = "Con mucho cariño ❤️"
+} = Astro.props;
+---
+
+<section class="greeting-card" id="felicitacion">
+  <div class="decoration">✦ ❄ ✦</div>
+
+  <p class="eyebrow">UNA ÉPOCA MÁGICA DEL AÑO</p>
+
+  <h2>{title}</h2>
+
+  <div class="divider"></div>
+
+  <p class="message">{message}</p>
+
+  <p class="signature">{signature}</p>
+
+  <div class="decoration">🎄 ✨ 🎁</div>
+</section>
+
+<style>
+  .greeting-card {
+    max-width: 750px;
+    margin: 70px auto;
+    padding: 55px 35px;
+    text-align: center;
+    background: #1b4035;
+    border: 1px solid #c5a45b;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #0005;
+  }
+
+  .decoration {
+    color: #e8c878;
+    font-size: 27px;
+    margin: 15px;
+  }
+
+  .eyebrow {
+    color: #e8c878;
+    letter-spacing: 3px;
+    font-size: 12px;
+  }
+
+  h2 {
+    color: #e8c878;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 6vw, 55px);
+    margin: 25px 0;
+  }
+
+  .divider {
+    width: 80px;
+    height: 2px;
+    background: #c5a45b;
+    margin: 25px auto;
+  }
+
+  .message {
+    color: white;
+    font-size: 18px;
+    line-height: 1.9;
+  }
+
+  .signature {
+    color: #e8c878;
+    font-style: italic;
+    margin-top: 30px;
+  }
+</style>

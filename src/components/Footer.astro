@@ -1,0 +1,32 @@
+---
+const { year = new Date().getFullYear() } = Astro.props;
+---
+
+<footer class="footer">
+  <p>🎄 Felicitación navideña 🎄</p>
+
+  <p>
+    Hecho con ❤️ para compartir la magia de la Navidad.
+  </p>
+
+</footer>
+
+<style>
+  .footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #0a211b;
+    color: #d7cba8;
+    line-height: 1.8;
+  }
+
+  .footer p:first-child {
+    color: #e8c878;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .footer small {
+    color: #a7b3ac;
+  }
+</style>

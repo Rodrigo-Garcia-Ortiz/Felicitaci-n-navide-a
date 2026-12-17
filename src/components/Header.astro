@@ -1,0 +1,68 @@
+---
+const { title, subtitle } = Astro.props;
+---
+
+<header class="header">
+  <a href="#inicio" class="logo">
+    ✦ {title}
+  </a>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#felicitacion">Felicitación</a>
+    <a href="#deseos">Deseos</a>
+  </nav>
+
+  <p class="subtitle">{subtitle}</p>
+</header>
+
+<style>
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    color: #e8c878;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 25px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  nav a:hover {
+    color: #e8c878;
+  }
+
+  .subtitle {
+    color: #d7cba8;
+    font-size: 13px;
+  }
+
+  @media (max-width: 650px) {
+    .header {
+      justify-content: center;
+      text-align: center;
+    }
+
+    nav {
+      width: 100%;
+      justify-content: center;
+      gap: 15px;
+    }
+  }
+</style>

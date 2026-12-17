@@ -1,0 +1,86 @@
+---
+const wishes = [
+  {
+    icon: "❤️",
+    title: "Amor",
+    description: "Que nunca falten el cariño y las personas especiales."
+  },
+  {
+    icon: "✨",
+    title: "Felicidad",
+    description: "Que cada día esté lleno de motivos para sonreír."
+  },
+  {
+    icon: "🌟",
+    title: "Nuevos sueños",
+    description: "Que el próximo año venga lleno de oportunidades."
+  }
+];
+---
+
+<section class="wishes" id="deseos">
+  <p class="eyebrow">NUESTROS MEJORES DESEOS</p>
+
+  <h2>Que el próximo año sea mágico</h2>
+
+  <div class="wishes-grid">
+    {wishes.map((wish) => (
+      <article class="wish-card">
+        <span>{wish.icon}</span>
+        <h3>{wish.title}</h3>
+        <p>{wish.description}</p>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .wishes {
+    padding: 70px 8%;
+    text-align: center;
+  }
+
+  .eyebrow {
+    color: #e8c878;
+    letter-spacing: 3px;
+  }
+
+  h2 {
+    color: #e8c878;
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 40px;
+  }
+
+  .wishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .wish-card {
+    background: #1b4035;
+    border: 1px solid #426052;
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  .wish-card span {
+    font-size: 40px;
+  }
+
+  .wish-card h3 {
+    color: #e8c878;
+  }
+
+  .wish-card p {
+    color: #e2e8e4;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 700px) {
+    .wishes-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
